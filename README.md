@@ -1,6 +1,6 @@
 # Deterministic elliptic curve logarithms over finite fields in polynomial space
 
-[Read the preprint](paper/manuscript.pdf) · [Lean statement](Review/formal/ProblemStatement.lean) · [Proof](Review/formal/ProblemProof.lean) · [Research checkpoints](#research-checkpoints)
+[Read the preprint](paper/manuscript.pdf) · [Lean statement](Review/formal/ProblemStatement.lean) · [Proof](Review/formal/ProblemProof.lean) · [Timeline](#timeline) · [Research checkpoints](#research-checkpoints)
 
 **Preprint for independent review, 15 December 2026.** This AI-assisted project gives a formal proof of a deterministic classical algorithm for elliptic curve logarithms over arbitrary finite fields in a polynomial basis. For two points on a smooth Weierstrass curve, the machine returns the order of the base point and the least nonnegative logarithm, or reports nonmembership.
 
@@ -8,7 +8,22 @@ With $b$ the bit length of the field cardinality, the bound is $2^{O(\sqrt{b\log
 
 ## Development and concurrent work
 
-The two [archived drafts](#research-checkpoints) record the progression from a proposed bound to a formally checked result. Our local verification log records the completed checks for the second draft at 14:52 UTC on 15 December 2026. We became aware of the concurrent elliptic curve preprint later that day and revised the manuscript to discuss it. The earlier drafts are preserved unchanged.
+The two [archived drafts](#research-checkpoints) record the progression from a proposed bound to a formally checked result. We revised the manuscript after learning of the concurrent elliptic curve preprint. Both archived drafts remain unchanged.
+
+### Timeline
+
+All times below are UTC on **15 December 2026**. The two X posts published the SHA-256 hashes of the archives. The drafts themselves were made public later in [this repository](https://github.com/LucBefpon/elliptic-logarithms-lean/commit/4fcd508646f657db050f97cf2acf1fff53a7e6ac).
+
+| Time (UTC) | Record | What it documents |
+|---|---|---|
+| 07:56:12 | [First X post](https://x.com/Befpon/status/2132746532101214680) | Hash of [checkpoint 1](checkpoints/checkpoint-1.zip), which proposed the time and space bounds for the marked prime-field problem and explored an extension. |
+| 14:52:32 | [Local verification log](verification/external-3.log#L19) | Completion of the external checks for the integrated proof recorded in checkpoint 2. |
+| 15:43:53 | [Kaiyi Zhang’s release commit](https://github.com/kzoacn/math/commit/c2c6968e5acc5d9d74a7b25863c8f4e8d6e1413d) | Git records this time for the commit introducing the elliptic curve preprint and its supplement. |
+| 15:49:55 | [Second X post](https://x.com/Befpon/status/2132865746590138476) | Hash of [checkpoint 2](checkpoints/checkpoint-2.zip), which includes the 106-page draft, key Lean files and verification record. |
+
+The first hash was posted **7 hours 47 minutes 41 seconds before** the recorded release commit, and the second **6 minutes 2 seconds after** it. Zhang’s [release history](https://github.com/kzoacn/math/blob/c2c6968e5acc5d9d74a7b25863c8f4e8d6e1413d/history.md#L3-L6) dates the first public version to 15 December. The [Chinese companion](https://github.com/kzoacn/math/blob/c2c6968e5acc5d9d74a7b25863c8f4e8d6e1413d/preprints/A-deterministic-subexponential-algorithm-for-elliptic-curve-discrete-logarithms-December-15-2026/supplement/paper/main.tex#L69) carries a 14 December revision date. The Git timestamp alone cannot establish the exact time of first public availability or who made the discovery first.
+
+### Scope of the overlap
 
 Kaiyi Zhang's [elliptic curve preprint](https://github.com/kzoacn/math/tree/c2c6968e5acc5d9d74a7b25863c8f4e8d6e1413d/preprints/A-deterministic-subexponential-algorithm-for-elliptic-curve-discrete-logarithms-December-15-2026) and [Chinese companion](https://github.com/kzoacn/math/blob/c2c6968e5acc5d9d74a7b25863c8f4e8d6e1413d/preprints/A-deterministic-subexponential-algorithm-for-elliptic-curve-discrete-logarithms-December-15-2026/supplement/paper/intro.tex#L35-L48) state overlapping results. The companion gives the same joint asymptotic time and space bounds. The methods share substantial mathematical ideas. We make no priority claim for these bounds or the broad strategy.
 
@@ -42,7 +57,7 @@ The additional command `python3 -I -B Review/checks/external.py proof` expects l
 
 ## Research checkpoints
 
-These two ZIP files preserve the exact bytes of earlier drafts. Their internal dates are local records. A hash can tie a file to a dated public post. It does not establish authorship, correctness or priority of discovery. For the current attribution and verification scope, use the revised preprint above.
+Compare the SHA-256 values below with the [first](https://x.com/Befpon/status/2132746532101214680) and [second](https://x.com/Befpon/status/2132865746590138476) public posts. The ZIPs preserve the exact bytes of the earlier drafts. Their internal dates come from the local system clock. For the current attribution and verification scope, use the revised preprint above.
 
 | Archive | Contents | SHA-256 |
 |---|---|---|
