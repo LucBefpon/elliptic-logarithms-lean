@@ -1,0 +1,108 @@
+Results and proof strategy	EllipticLogarithm.statement	The first problem in ordinary Mathlib terms
+Results and proof strategy	EllipticLogarithm.solution	The elliptic machine without any computational premise
+Results and proof strategy	SharpQuadraticSum.statement	The independent problem for sharp boxes
+Results and proof strategy	SharpQuadraticSum.solution	The sharp box machine for positive lengths
+Results and proof strategy	SharpQuadraticSum.Dyadic.statement	Both phase conventions, arbitrary sides and a common dyadic grid
+Results and proof strategy	SharpQuadraticSum.Dyadic.solution	The strengthened result including bit costs
+Arithmetic and a common annihilator	ECDLP.GroupReduction.Trace.preliminary	Frobenius and the trace before reconstruction
+Arithmetic and a common annihilator	ECDLP.GroupReduction.Trace.annihilator	Assembling the trace information
+Arithmetic and a common annihilator	ECDLP.GroupReduction.Trace.schoof_correct	Correctness of the residue search
+Arithmetic and a common annihilator	ECDLP.GroupReduction.Trace.Dense.schoof_correct	Dense arithmetic version
+Arithmetic and a common annihilator	ECDLP.RAM.Problem.annihilator	Bounded program for this stage
+From group logarithms to digit boxes	ECDLP.GroupReduction.streamSolve_correct	Peeling small factors by a scan
+From group logarithms to digit boxes	ECDLP.GroupReduction.primePower_correct	Prime power digits
+From group logarithms to digit boxes	ECDLP.GroupReduction.Miller.digit_spec	The characteristic digit over the short model
+From group logarithms to digit boxes	ECDLP.GroupReduction.Signed.exists_safe	Existence of a collision-free radix within the search range
+From group logarithms to digit boxes	ECDLP.GroupReduction.Signed.mixedSearch_certifies_halves	The cross collision test and half points
+From group logarithms to digit boxes	ECDLP.GroupReduction.cappedSearch_correct	Why cancellation on long prefixes does not affect the answer
+From group logarithms to digit boxes	ECDLP.GroupReduction.Signed.Guarded.solve_contract	The guarded solver with a marker premise
+From group logarithms to digit boxes	ECDLP.GroupReduction.RadixBox.ExactBoxes	What exact arithmetic the reduction needs
+From group logarithms to digit boxes	ECDLP.GroupReduction.RadixBox.box_contract	Group reduction assuming box agreement
+From group logarithms to digit boxes	ECDLP.RAM.BoxPlan	Uniformity and cost interface for the box answers
+Homogeneous coordinates on the finite curve	ECDLP.Tate.Secants.cube	The addition law used for propagating homogeneous values
+Homogeneous coordinates on the finite curve	ECDLP.Tate.Cubic.Sequence.correct	One-dimensional ladder calculation
+Homogeneous coordinates on the finite curve	ECDLP.Tate.Lattice.Recipe.correct	Evaluation with the signed seeds
+A sparse marker for the entire box	ECDLP.Marker.Walk.cleared	The induction identity away from a hit
+A sparse marker for the entire box	ECDLP.Marker.Hit.cleared	The second induction identity at a hit
+A sparse marker for the entire box	ECDLP.Marker.Hit.live	Nonvanishing of the multiplier at a hit
+A sparse marker for the entire box	ECDLP.Marker.compile	Product count, width and exponent control
+A sparse marker for the entire box	ECDLP.RAM.MarkerProgram.treeE	Uniform generation of the addition tree
+A sparse marker for the entire box	ECDLP.Tate.Curve.test_support	Support of the homogeneous marker test
+A sparse marker for the entire box	ECDLP.GroupReduction.RadixBox.order_support	Group interpretation for the shifted order query
+A sparse marker for the entire box	ECDLP.GroupReduction.RadixBox.log_support	Group interpretation for the logarithm query
+A sparse marker for the entire box	ECDLP.GroupReduction.RadixBox.budget_bits	Bit size of the folded indices
+Finite theta identities over a nilpotent ring	ECDLP.Tate.Trunc.regular_boxes	Regularized theta coefficients as finite sums
+A low-degree path and scalar coefficient access	ECDLP.Tate.Path.Stage.alignment	Compatibility of the path with the regularized formulas
+A low-degree path and scalar coefficient access	ECDLP.Tate.Schedule.Branch.bounds	The cost of scalar coefficient access
+A low-degree path and scalar coefficient access	ECDLP.Tate.Uniform.exactBoxes	Discharges the group agreement interface under numerical accuracy
+A low-degree path and scalar coefficient access	ECDLP.Tate.Uniform.boxPlan	Discharges the program interface under a numerical program
+A single integral lift for a box	ECDLP.Clear.joint	One lift across a family of specializations
+A single integral lift for a box	ECDLP.Clear.universal	Stronger quantifier order for all models
+Recovering the box value by short scans	ECDLP.Clear.transfer_eq	Signed interpolation between auxiliary and integral values
+Recovering the box value by short scans	ECDLP.SignedCRT.room	Supply of small auxiliary primes
+Recovering the box value by short scans	ECDLP.SignedCRT.recover	Rounded correction for signed reconstruction
+Recovering the box value by short scans	ECDLP.Clear.Entry.evaluate_eq	Reconstruction applied to lifted integer coefficients
+From a jet coefficient to one quadratic histogram	ECDLP.Deform.coefficient_eq	Interpolation after the common exponent shift
+From a jet coefficient to one quadratic histogram	ECDLP.Laurent.Job.output_spec	Assembly of the diagram with one label
+Replacing the sharp cutoff by Gaussians	ECDLP.Poisson.mixture	Signed refinement in one variable
+Replacing the sharp cutoff by Gaussians	ECDLP.Quadratic.sharp_box	Sharp cutoff error bound for a whole box
+Reduction of rational Gaussian sums	DLog.ReductionSpec.reduce_correct	Port of Zhang's exact reduction
+Reduction of rational Gaussian sums	DLog.ReductionSpec.cost_le	Imported bound on search nodes
+Reduction of rational Gaussian sums	ECDLP.RAM.QMatE.reduce	First-order bounded implementation of that output
+Reduction of rational Gaussian sums	ECDLP.Gauss.Quotient.Ambient.good	Geometric certificate for the selected frame
+Reduction of rational Gaussian sums	ECDLP.Gauss.Frame.select_spec	Selection of a transformation word
+Reduction of rational Gaussian sums	ECDLP.Gauss.Packet.selected	Transformed packet identity and decay
+Reduction of rational Gaussian sums	ECDLP.Gauss.Packet.amplification	Bound on the complex scalar multiplier
+Reduction of rational Gaussian sums	ECDLP.Gauss.Packet.cut_error	Absolute error of cube truncation
+Certified evaluation of a quadratic box sum	ECDLP.Numerics.sharp_error	The numerical error needed for the histogram
+Certified evaluation of a quadratic box sum	ECDLP.BoxSum.verified	Absolute complex error at the requested precision
+Certified evaluation of a quadratic box sum	ECDLP.BoxSum.Request.compute	Program for the standalone request
+Certified evaluation of a quadratic box sum	ECDLP.BoxSum.quadratic_boxes	Finite transition table and complete cost for the standalone problem
+Certified evaluation of a quadratic box sum	SharpQuadraticSum.Dyadic.adjusted	Converting the unhalved form before reducing entries
+Certified evaluation of a quadratic box sum	SharpQuadraticSum.Dyadic.Query.grid_bound	Polynomial bound on the exponent of the output denominator
+Certified evaluation of a quadratic box sum	SharpQuadraticSum.Dyadic.Query.compute	Testing for an empty axis and forming the matrix
+The binary input and output	EllipticLogarithm.input	Literal fixed-width record definition
+The binary input and output	EllipticLogarithm.answer	Meaning of the two output numbers
+The binary input and output	EllipticLogarithm.input_length	Exact length
+The binary input and output	EllipticLogarithm.size_bounds	Bounds in terms of the field cardinality
+The binary input and output	EllipticLogarithm.group_meaning	Point order, subgroup and least representative
+The binary input and output	EllipticLogarithm.answer_unique	Two answers must coincide
+The binary input and output	EllipticLogarithm.Reader.input_prefix	Unique recovery of the full mathematical request and any following bits
+The binary input and output	EllipticLogarithm.Reader.reply_prefix	Unique recovery of two numbers and any following bits
+The binary input and output	CompactFamily.primes	Unbounded supply of characteristics congruent to five modulo eight
+The binary input and output	CompactFamily.binomial	Irreducible binomials in every power-of-two degree
+The binary input and output	CompactFamily.valid	Sparse requests on a smooth curve with both points at infinity
+The binary input and output	CompactFamily.exact_length	Bit count on the sparse family
+The binary input and output	CompactFamily.sharp	Quadratic gap between compact length and field bits on valid requests
+The binary input and output	CompactFamily.no_smaller_power	Failure of every uniformly smaller power in the length conversion
+The binary input and output	ECDLP.Wire.coverage	Canonical compact records cover the polynomial models
+The binary input and output	ECDLP.Wire.language	Image of the canonical compact query
+The binary input and output	ECDLP.Conclusion.ecdlp_lists	Compact input theorem using field bits
+The binary input and output	ECDLP.Conclusion.by_length	The compact and header variants
+The binary input and output	ECDLP.Fixed.decode	Reading the padded input
+The binary input and output	ECDLP.Fixed.ecdlp_fixed	The fixed-width transition table theorem
+The binary input and output	ECDLP.Literal.literal	The two compact examples
+The binary input and output	EllipticLogarithm.FixedLiteral.literal	One machine on seven fixed-width words with time and space bounds
+The binary input and output	EllipticLogarithm.FixedLiteral.literal_eval	The seven ordinary partial evaluator equalities
+From bounded arithmetic to one transition table	ECDLP.Gauss.Growth.SmallDim	Condition on dimension in the common resource schedule
+From bounded arithmetic to one transition table	ECDLP.Parameters.rate	The subexponential growth estimate
+From bounded arithmetic to one transition table	ECDLP.RAM.Build	First-order program witness and two costs
+From bounded arithmetic to one transition table	ECDLP.RAM.Build.fold	Uniformity, state size and recomputation in a loop
+From bounded arithmetic to one transition table	ECDLP.RAM.reductionE	Eliminating the lattice implementation premise
+From bounded arithmetic to one transition table	ECDLP.RAM.Problem.computed	Composing the elliptic calculation
+From bounded arithmetic to one transition table	ECDLP.Verified.uniform	Closed first-order program existence
+From bounded arithmetic to one transition table	ECDLP.GroupReduction.BitMachine.arithmetic	Arithmetic sweeps and space on the bit stacks
+From bounded arithmetic to one transition table	ECDLP.Post.compile	Compiling to a single-tape machine
+From bounded arithmetic to one transition table	ECDLP.Post.Ordinal.trajectory	A genuine run, its stopping time and the absolute head position
+From bounded arithmetic to one transition table	ECDLP.Post.Ordinal.on_array	Independent finite array description of that run
+From bounded arithmetic to one transition table	Turing.TM0.Machine	Mathlib's finite-control transition type
+From bounded arithmetic to one transition table	EllipticLogarithm.run	Successful steps, storage region, halt and entire final tape
+From bounded arithmetic to one transition table	EllipticLogarithm.run_unique	Uniqueness of time and output
+A limitation of fixed masks for duplicating variables	ECDLP.Mask.obstruction	Rank obstruction for fixed masks
+A limitation of fixed masks for duplicating variables	ECDLP.Mask.symmetric_obstruction	Restriction to symmetric forms
+An alternative finite reduction to bilinear phases	Correlation.Polar.DyadicOracle	Exact scope and accuracy of a numerical query
+An alternative finite reduction to bilinear phases	Correlation.Reduction.finite_reduction	Conditional numerical implication
+An alternative finite reduction to bilinear phases	Correlation.Reduction.Access	Decision-tree cost model
+An alternative finite reduction to bilinear phases	Correlation.Reduction.query_bound	Polynomial base to a linear exponent in the dimension
+An alternative finite reduction to bilinear phases	Correlation.Reduction.oracle_exists	Inhabited numerical contract with no cost claim
+An alternative finite reduction to bilinear phases	Correlation.Polar.early_reduction_counterexample	Why early reduction modulo one fails

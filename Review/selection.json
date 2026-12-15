@@ -1,0 +1,58 @@
+{
+  "MathProofs/ThetaRow.lean": {
+    "sha256": "e3eaa12b989669701a0c83308b967f45cf58d3e2f3192ae8983f6a00296c2701",
+    "inclusive_lines": [
+      [
+        12,
+        16
+      ]
+    ]
+  },
+  "MathProofs/ThetaTree.lean": {
+    "sha256": "5828250bb19f3edd234d70d5ba64b77caf6cb10b314665d4e081084c15ccd4fc",
+    "inclusive_lines": [
+      [
+        21,
+        24
+      ],
+      [
+        29,
+        34
+      ],
+      [
+        85,
+        94
+      ]
+    ]
+  },
+  "MathProofs/ThetaTerms.lean": {
+    "sha256": "67bcd01091012d11ebadbd637a94ba2a4bf57bbf4e2b0c172ae3ec636de8e340",
+    "inclusive_lines": [
+      [
+        11,
+        15
+      ],
+      [
+        47,
+        55
+      ],
+      [
+        62,
+        77
+      ],
+      [
+        93,
+        135
+      ]
+    ]
+  },
+  "MathProofs/ThetaRadix.lean": {
+    "sha256": "3581c2c22637607350de5f5412fe7f687fa5fd8b19705035744f201b0909f66d",
+    "inclusive_lines": [
+      [
+        9,
+        294
+      ]
+    ]
+  }
+}

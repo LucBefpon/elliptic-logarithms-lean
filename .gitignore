@@ -1,0 +1,13 @@
+.DS_Store
+*.olean
+*.ilean
+*.pyc
+__pycache__/
+.lake/
+Review/vendor/
+Review/logs/
+Review/build/
+Review/tmp/
+Review/fresh/
+Review/audit/
+private-sources.zip
