@@ -1,0 +1,19 @@
+2026-12-15T19:06:03+00:00  Full invocation export, inspect, nanoda, lean4lean, paranoid, leanchecker
+2026-12-15T19:06:03+00:00  export (f636fac376b5e32381aa32aa90e4a51e4092176b2a9ad28bc7d7c74d61237897  leanexport)
+2026-12-15T19:08:09+00:00  export exited 0 in 125.5s
+2026-12-15T19:08:09+00:00  750,497,890 bytes of exported proof data
+2026-12-15T19:08:16+00:00  Inspected 13,935,987 records, 67,001 theorems, all 52 targets with proof values, only ['propext', 'Quot.sound', 'Classical.choice']
+2026-12-15T19:09:28+00:00  PASS isolated statement and solution-type comparison
+2026-12-15T19:09:29+00:00  nanoda (85daddc584afe0d8fa28e18d4c566219bc3c8ddd8b0d43b90285a8f5b35faf2c  nanoda_bin)
+2026-12-15T19:12:15+00:00  nanoda exited 0 in 166.3s
+2026-12-15T19:12:15+00:00  Checked 89059 declarations with no errors
+2026-12-15T19:12:16+00:00  lean4lean (5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea  lean4lean)
+2026-12-15T19:20:18+00:00  lean4lean exited 0 in 481.5s
+2026-12-15T19:20:18+00:00  checked 85925 declarations
+2026-12-15T19:20:18+00:00  paranoid (668a0fbbd98996db5b1ef210386baf2304ad37562893625e105810e531b5c481  leanchecker-paranoid)
+2026-12-15T19:27:56+00:00  paranoid exited 0 in 457.5s
+2026-12-15T19:27:56+00:00  Lean default kernel accepts the solution
+2026-12-15T19:27:57+00:00  leanchecker (30ef5b70a29002c8835d6a44979876daad8c75380b7a95c05720750f403a0092  leanchecker)
+2026-12-15T19:34:58+00:00  leanchecker exited 0 in 421.2s
+2026-12-15T19:34:58+00:00  Lean default kernel accepts the solution
+2026-12-15T19:35:02+00:00  PASS full release checks export, inspect, nanoda, lean4lean, paranoid, leanchecker on 5d773b28b0272fa42ca57f4026857f57f4c0a13cc351479a733c0e86f6460cca

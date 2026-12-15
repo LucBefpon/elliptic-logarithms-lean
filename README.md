@@ -27,7 +27,9 @@ The first hash was posted **7 hours 47 minutes 41 seconds before** the recorded 
 
 Kaiyi Zhang's [elliptic curve preprint](https://github.com/kzoacn/math/tree/c2c6968e5acc5d9d74a7b25863c8f4e8d6e1413d/preprints/A-deterministic-subexponential-algorithm-for-elliptic-curve-discrete-logarithms-December-15-2026) and [Chinese companion](https://github.com/kzoacn/math/blob/c2c6968e5acc5d9d74a7b25863c8f4e8d6e1413d/preprints/A-deterministic-subexponential-algorithm-for-elliptic-curve-discrete-logarithms-December-15-2026/supplement/paper/intro.tex#L35-L48) state overlapping results. The companion gives the same joint asymptotic time and space bounds. The methods share substantial mathematical ideas. We make no priority claim for these bounds or the broad strategy.
 
-Our contribution is an end-to-end Lean derivation down to machine transitions and alternative arguments for several mathematical steps. See the [comparison](Review/manuscript/related.typ) and [Zhang's description of the scope of his Lean checks](https://github.com/kzoacn/math/tree/c2c6968e5acc5d9d74a7b25863c8f4e8d6e1413d/lean/ec-dlog). This work builds on Zhang's earlier multiplicative discrete logarithm work and incorporates a [port of selected Lean routines](Review/port/README.md) under the [original MIT license](Review/port/LICENSE).
+The [manuscript comparison](Review/manuscript/related.typ) addresses [Zhang’s earlier Lean development](https://github.com/kzoacn/math/tree/c2c6968e5acc5d9d74a7b25863c8f4e8d6e1413d/lean/ec-dlog). Zhang’s [subsequent release](https://github.com/kzoacn/math/releases/tag/ec-dlog-lean-v1) also formalizes a deterministic single-tape time bound for elliptic curve logarithms. Its [scope statement](https://github.com/kzoacn/math/blob/da1a0f64cfafdffb6dc58934c458d2684a0ea0b2/lean/ec-dlog-lean/README.md) treats the earlier working-space bound separately. Our [Lean specification](Review/formal/ProblemStatement.lean) gives simultaneous time and polynomial-space bounds for the same machine.
+
+This work builds on Zhang's earlier multiplicative discrete logarithm work and incorporates a [port of selected Lean routines](Review/port/README.md) under the [original MIT license](Review/port/LICENSE).
 
 OpenAI Codex and specialized subagents contributed to the mathematics, software, formalization, literature review and writing. The manuscript details their roles. Independent human mathematical review is welcome.
 
@@ -37,7 +39,9 @@ The [proof guide](Review/audit/ProofMap.md) links the manuscript to 108 Lean dec
 
 The two principal proof endpoints are [EllipticLogarithm.solution](Review/formal/ProblemProof.lean) and [SharpQuadraticSum.solution](Review/formal/SharpProof.lean). The latter addresses [incomplete rational quadratic sums](Review/formal/SharpStatement.lean).
 
-The [recorded checker results](verification/external-3.log) apply to the earlier integrated build in checkpoint 2. Both main statement and solution files in this distribution match the files from that run byte for byte. The distribution here is a smaller selection with additional supporting results. The earlier logs do not certify every file in this selection. See the [verification chapter](Review/manuscript/repro.typ) for the scope of the results.
+On 15 December 2026 the [clean rebuild](verification/public-rebuild/standalone-2.log) of all 979 local Lean source files in the public selection passed fresh kernel replay. The [export checks](verification/public-rebuild/export-standalone-2.log) passed with Nanoda, Lean4Lean, leanchecker-paranoid and leanchecker. The [regenerated guide](verification/public-rebuild/checked-map-standalone-2.log) matches the published copy. These are project-run verification records. The [earlier logs](verification/external-3.log) cover the larger integrated build in checkpoint 2.
+
+To compare the checkout with the exact sources used in this rebuild, run `shasum -a 256 -c verification/public-rebuild/sources.sha256`.
 
 To inspect the included source manifest and list the local Lean modules, run these commands at the repository root with Python 3.11 or later.
 
@@ -94,3 +98,7 @@ The [fifth commitment](checkpoints/checkpoint-5.sha256) records six private arch
 ### Checkpoint 6 · Verification, counting and exact volume
 
 The [sixth commitment](checkpoints/checkpoint-6.sha256) covers five private archives containing verification records, research drafts and supporting calculations. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-6) dates public disclosure of their digests. Review is ongoing. This record makes no claim of correctness or priority.
+
+### Related preprint
+
+[Arbitrary finite fluctuations in rational triangles and three-variable denumerants](https://github.com/LucBefpon/lattice-counting/releases/tag/triangles-v1) develops a counting result recorded in the private drafts behind checkpoints 5 and 6. Its separate repository contains the paper, examples, tests and four supporting Lean identities.
