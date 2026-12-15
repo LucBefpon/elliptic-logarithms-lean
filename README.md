@@ -75,3 +75,14 @@ The [third commitment](checkpoints/checkpoint-3.sha256) records the SHA-256 dige
 ```text
 4d0db59244724e39beb45f42b8bb721f23714a959b6a2426c9fb8252e546468b  Counting-L1.zip
 ```
+
+### Checkpoint 4 · Lattice counting and continuous volume
+
+Checkpoint 4 records two private research drafts on exact lattice counting and continuous volume. The first archive preserves the original draft. The supplement captures subsequent work on the constructions, tests and partial Lean proofs.
+
+```text
+3355b3e6aad8822f28389adfdd535fae0f3c2ac640bf2234dd3fd810caab89dc  Counting-L2.zip
+24fad53c9c4018a777f787cf42f6b9fe029c5173b26884885cb031d22123afb1  Counting-L2-supplement.zip
+```
+
+The [checksum file](checkpoints/checkpoint-4.sha256) and [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-4) document when the digests were made public. Both archives remain private pending review. This record makes no claim of correctness or priority.
