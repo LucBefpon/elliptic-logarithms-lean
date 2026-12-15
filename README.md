@@ -33,6 +33,8 @@ OpenAI Codex and specialized subagents contributed to the mathematics, software,
 
 ## Verification
 
+The [proof guide](Review/audit/ProofMap.md) links the manuscript to 108 Lean declarations. The final command in the clean replay instructions compares the regenerated guide with this copy.
+
 The two principal proof endpoints are [EllipticLogarithm.solution](Review/formal/ProblemProof.lean) and [SharpQuadraticSum.solution](Review/formal/SharpProof.lean). The latter addresses [incomplete rational quadratic sums](Review/formal/SharpStatement.lean).
 
 The [recorded checker results](verification/external-3.log) apply to the earlier integrated build in checkpoint 2. Both main statement and solution files in this distribution match the files from that run byte for byte. The distribution here is a smaller selection with additional supporting results. The earlier logs do not certify every file in this selection. See the [verification chapter](Review/manuscript/repro.typ) for the scope of the results.

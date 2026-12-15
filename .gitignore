@@ -9,5 +9,6 @@ Review/logs/
 Review/build/
 Review/tmp/
 Review/fresh/
-Review/audit/
+Review/audit/*
+!Review/audit/ProofMap.md
 private-sources.zip
