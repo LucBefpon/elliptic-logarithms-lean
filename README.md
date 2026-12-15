@@ -90,3 +90,7 @@ The [checksum file](checkpoints/checkpoint-4.sha256) and [GitHub release](https:
 ### Checkpoint 5 · Elliptic nets, lattice counting and exact volume
 
 The [fifth commitment](checkpoints/checkpoint-5.sha256) records six private archives. These include three earlier drafts and one working snapshot from each project. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-5) dates public disclosure of the digests. Review is ongoing. This record makes no claim of correctness or priority.
+
+### Checkpoint 6 · Verification, counting and exact volume
+
+The [sixth commitment](checkpoints/checkpoint-6.sha256) covers five private archives containing verification records, research drafts and supporting calculations. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-6) dates public disclosure of their digests. Review is ongoing. This record makes no claim of correctness or priority.
