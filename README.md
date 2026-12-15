@@ -115,6 +115,10 @@ The [ninth commitment](checkpoints/checkpoint-9.sha256) covers seven private arc
 
 The [tenth commitment](checkpoints/checkpoint-10.sha256) covers eight private archives, including four workspace snapshots and four earlier research records. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-10) dates the public disclosure of the digests. The commitment makes no claim of correctness or priority.
 
-### Related preprint
+A [separate supplement](checkpoints/checkpoint-10-supplement.sha256) records one further private archive completed after the eight original digests were published. It has its own [release timestamp](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-10-supplement).
+
+### Related preprints
 
 [Arbitrary finite fluctuations in rational triangles and three-variable denumerants](https://github.com/LucBefpon/lattice-counting/releases/tag/triangles-v1) develops a counting result recorded in the private drafts behind checkpoints 5 and 6. Its separate repository contains the paper, examples, tests and four supporting Lean identities.
+
+[The first reversal of exact Frobenius levels](https://github.com/LucBefpon/lattice-counting/releases/tag/reversals-v1) develops a draft preserved in checkpoint 10. The public edition includes the Lean proof of the first reversal index 14, the written arguments for additional results, and three computational checks.
