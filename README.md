@@ -65,3 +65,11 @@ Compare the SHA-256 values below with the [first](https://x.com/Befpon/status/21
 | [Checkpoint 2](checkpoints/checkpoint-2.zip) | Earlier 106-page manuscript, key Lean files and verification record | `114ebdabfa567e49a8509a0c0ac0e6f47729b4827fdcab1d33b224b33269b993` |
 
 Verify the original ZIP files directly with `shasum -a 256 -c checkpoints/SHA256SUMS`. They also contain digests of separate supporting archives retained privately. Those archives are unnecessary for checking these two hashes.
+
+### Checkpoint 3 · Lattice counting
+
+The [third commitment](checkpoints/checkpoint-3.sha256) records the SHA-256 digest of a private research draft on exact lattice counting. The archive remains private pending further verification and review. The [GitHub release record](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-3) dates the public disclosure of the digest. The commitment makes no claim of correctness or priority.
+
+```text
+4d0db59244724e39beb45f42b8bb721f23714a959b6a2426c9fb8252e546468b  Counting-L1.zip
+```
