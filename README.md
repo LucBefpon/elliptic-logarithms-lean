@@ -131,6 +131,10 @@ A [separate supplement](checkpoints/checkpoint-12-supplement.sha256) records a l
 
 The [thirteenth commitment](checkpoints/checkpoint-13.sha256) covers ten private archives. Four capture research workspaces, one records the publication review inventory and five preserve separate research records. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-13) dates disclosure of the digests. Review continues. This record makes no claim of correctness or priority.
 
+### Checkpoint 14 · Research and verification
+
+The [fourteenth commitment](checkpoints/checkpoint-14.sha256) covers eleven private archives. Six document research and review work, and five preserve separate research records. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-14) dates the disclosure of the digests. Review continues. This record makes no claim of correctness or priority.
+
 ### Related preprints
 
 [Arbitrary finite fluctuations in rational triangles and three-variable denumerants](https://github.com/LucBefpon/lattice-counting/releases/tag/triangles-v1) develops a counting result recorded in the private drafts behind checkpoints 5 and 6. Its separate repository contains the paper, examples, tests and four supporting Lean identities.
