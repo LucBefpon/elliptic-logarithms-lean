@@ -183,9 +183,15 @@ The [twenty-fifth commitment](checkpoints/checkpoint-25.sha256) records 19 SHA-2
 
 The [twenty-sixth commitment](checkpoints/checkpoint-26.sha256) records 86 SHA-256 digests for private archives across sixteen projects. These include work in progress. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-26) dates disclosure of these digests. This record makes no claim of correctness or priority.
 
+### Checkpoint 27 · Research and verification updates
+
+The [twenty-seventh commitment](checkpoints/checkpoint-27.sha256) records 11 SHA-256 digests for private archives across eight projects. These include the completed Review handoff and ongoing verification work. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-27) dates disclosure of these digests. This record makes no claim of correctness or priority.
+
 ### Related preprints
 
-The [joint release on relative and fractional Helly theorems](https://github.com/LucBefpon/lattice-counting/releases/tag/helly-v1) includes both preprints, ten Lean modules for five supporting results, the verification record and finite tests. The main geometric arguments are written proofs.
+[Counting lattice points in a single centered planar ellipse](https://github.com/LucBefpon/lattice-counting/releases/tag/ellipses-v2.1) includes an elementary proof, selected Lean results and reproducible checks. The revised paper explains the connection to Ganz’s earlier boundary count.
+
+The [joint release on relative and fractional Helly theorems](https://github.com/LucBefpon/lattice-counting/releases/tag/helly-v2.1) includes both preprints, ten Lean modules for five supporting results, the verification record and finite tests. The main geometric arguments are written proofs.
 
 [A single positive quadratic equation on a path](https://github.com/LucBefpon/lattice-counting/releases/tag/paths-v1) studies existence and counting for a prescribed target. [Integer quadratic programming with few constraints](https://github.com/LucBefpon/lattice-counting/releases/tag/quadratic-v1) studies minimization under linear constraints. Both preprints include written proofs, Lean checks of selected results and reproducible numerical tests.
 
