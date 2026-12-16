@@ -147,7 +147,13 @@ The [sixteenth commitment](checkpoints/checkpoint-16.sha256) covers 10 private a
 
 The [seventeenth commitment](checkpoints/checkpoint-17.sha256) covers 11 private archives. Five record work across the research and review projects. The remaining archives preserve separate research records. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-17) dates the disclosure of these digests. This record makes no claim of correctness or priority.
 
+### Checkpoint 18 · Research and verification updates
+
+The [eighteenth commitment](checkpoints/checkpoint-18.sha256) covers 12 private archives. Five record work across the research and review projects. The remaining archives preserve separate research records. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-18) dates the disclosure of these digests. This record makes no claim of correctness or priority.
+
 ### Related preprints
+
+[From k-cliques to lattice counts and volumes of integral polytopes in dimension 2k](https://github.com/LucBefpon/lattice-counting/releases/tag/guards-v1) and [Counting with one positive equation](https://github.com/LucBefpon/lattice-counting/releases/tag/sparse-v1) give two ways to recover a clique count. The releases include written proofs, Lean verification of selected identities and reproducible numerical checks.
 
 [When the largest gap exceeds the last unique representation](https://github.com/LucBefpon/lattice-counting/releases/tag/four-v1) classifies four-coin reversals. The release includes the preprint, 20 Lean proof modules, verification records and numerical tests. Lean covers the classification and gap formula given the two maxima. The extremal bounds and asymptotic count rely on written proofs.
 
