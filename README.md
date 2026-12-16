@@ -135,7 +135,13 @@ The [thirteenth commitment](checkpoints/checkpoint-13.sha256) covers ten private
 
 The [fourteenth commitment](checkpoints/checkpoint-14.sha256) covers eleven private archives. Six document research and review work, and five preserve separate research records. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-14) dates the disclosure of the digests. Review continues. This record makes no claim of correctness or priority.
 
+### Checkpoint 15 · Research and publication review
+
+The [fifteenth commitment](checkpoints/checkpoint-15.sha256) covers 7 private archives. Five record work across the research and review projects. The remaining archives preserve separate research records. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-15) dates the disclosure of these digests. This record makes no claim of correctness or priority.
+
 ### Related preprints
+
+[Three coins and a triangle](https://github.com/LucBefpon/lattice-counting/releases/tag/threshold-v1) studies the largest amount with fewer than a specified number of representations. Its public release includes the preprint, Lean sources for the encoding and bit-length bounds, and four computational checks. The running time and complexity classifications rely on written proofs.
 
 [Arbitrary finite fluctuations in rational triangles and three-variable denumerants](https://github.com/LucBefpon/lattice-counting/releases/tag/triangles-v1) develops a counting result recorded in the private drafts behind checkpoints 5 and 6. Its separate repository contains the paper, examples, tests and four supporting Lean identities.
 
