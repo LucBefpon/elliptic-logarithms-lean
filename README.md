@@ -175,6 +175,10 @@ The [twenty-third commitment](checkpoints/checkpoint-23.sha256) records 13 SHA-2
 
 The [twenty-fourth commitment](checkpoints/checkpoint-24.sha256) records 22 SHA-256 digests for private archives across twelve projects. These include work in progress. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-24) dates disclosure of these digests. This record makes no claim of correctness or priority.
 
+### Checkpoint 25 · Research and verification updates
+
+The [twenty-fifth commitment](checkpoints/checkpoint-25.sha256) records 19 SHA-256 digests for private archives across thirteen projects. These include work in progress. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-25) dates disclosure of these digests. This record makes no claim of correctness or priority.
+
 ### Related preprints
 
 The [joint release on relative and fractional Helly theorems](https://github.com/LucBefpon/lattice-counting/releases/tag/helly-v1) includes both preprints, ten Lean modules for five supporting results, the verification record and finite tests. The main geometric arguments are written proofs.
