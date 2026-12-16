@@ -155,7 +155,13 @@ The [eighteenth commitment](checkpoints/checkpoint-18.sha256) covers 12 private 
 
 The [nineteenth commitment](checkpoints/checkpoint-19.sha256) covers 11 private archives, including five project snapshots and six separate research records. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-19) dates the disclosure of these digests. Review is ongoing. This record makes no claim of correctness or priority.
 
+### Checkpoint 20 · Quadratic preprints and research updates
+
+The [twentieth commitment](checkpoints/checkpoint-20.sha256) records 12 SHA-256 digests. Two cover the public preprint packages below. The remaining 10 cover private research and verification archives, including work in progress. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-20) dates disclosure of these digests. This record makes no claim of correctness or priority.
+
 ### Related preprints
+
+[A single positive quadratic equation on a path](https://github.com/LucBefpon/lattice-counting/releases/tag/paths-v1) studies existence and counting for a prescribed target. [Integer quadratic programming with few constraints](https://github.com/LucBefpon/lattice-counting/releases/tag/quadratic-v1) studies minimization under linear constraints. Both preprints include written proofs, Lean checks of selected results and reproducible numerical tests.
 
 [From k-cliques to lattice counts and volumes of integral polytopes in dimension 2k](https://github.com/LucBefpon/lattice-counting/releases/tag/guards-v1) and [Counting with one positive equation](https://github.com/LucBefpon/lattice-counting/releases/tag/sparse-v1) give two ways to recover a clique count. The releases include written proofs, Lean verification of selected identities and reproducible numerical checks.
 
