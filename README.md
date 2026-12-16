@@ -159,6 +159,10 @@ The [nineteenth commitment](checkpoints/checkpoint-19.sha256) covers 11 private 
 
 The [twentieth commitment](checkpoints/checkpoint-20.sha256) records 12 SHA-256 digests. Two cover the public preprint packages below. The remaining 10 cover private research and verification archives, including work in progress. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-20) dates disclosure of these digests. This record makes no claim of correctness or priority.
 
+### Checkpoint 21 · Research and verification updates
+
+The [twenty-first commitment](checkpoints/checkpoint-21.sha256) records 13 SHA-256 digests for private archives across seven projects. These include work in progress. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-21) dates disclosure of these digests. This record makes no claim of correctness or priority.
+
 ### Related preprints
 
 [A single positive quadratic equation on a path](https://github.com/LucBefpon/lattice-counting/releases/tag/paths-v1) studies existence and counting for a prescribed target. [Integer quadratic programming with few constraints](https://github.com/LucBefpon/lattice-counting/releases/tag/quadratic-v1) studies minimization under linear constraints. Both preprints include written proofs, Lean checks of selected results and reproducible numerical tests.
