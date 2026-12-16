@@ -167,7 +167,13 @@ The [twenty-first commitment](checkpoints/checkpoint-21.sha256) records 13 SHA-2
 
 The [twenty-second commitment](checkpoints/checkpoint-22.sha256) records 9 SHA-256 digests for private archives across eight projects. These include work in progress. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-22) dates disclosure of these digests. This record makes no claim of correctness or priority.
 
+### Checkpoint 23 · Research and verification updates
+
+The [twenty-third commitment](checkpoints/checkpoint-23.sha256) records 13 SHA-256 digests for private archives across eight projects. These include work in progress. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-23) dates disclosure of these digests. This record makes no claim of correctness or priority.
+
 ### Related preprints
+
+The [joint release on relative and fractional Helly theorems](https://github.com/LucBefpon/lattice-counting/releases/tag/helly-v1) includes both preprints, ten Lean modules for five supporting results, the verification record and finite tests. The main geometric arguments are written proofs.
 
 [A single positive quadratic equation on a path](https://github.com/LucBefpon/lattice-counting/releases/tag/paths-v1) studies existence and counting for a prescribed target. [Integer quadratic programming with few constraints](https://github.com/LucBefpon/lattice-counting/releases/tag/quadratic-v1) studies minimization under linear constraints. Both preprints include written proofs, Lean checks of selected results and reproducible numerical tests.
 
