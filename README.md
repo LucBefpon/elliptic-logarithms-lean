@@ -223,6 +223,10 @@ The [thirty-fifth commitment](checkpoints/checkpoint-35.sha256) records 34 SHA-2
 
 The [thirty-sixth commitment](checkpoints/checkpoint-36.sha256) records 37 SHA-256 digests for private archives covering research notes, independent reviews and the portfolio index. They include manuscript revisions, proof drafts, verification records and a new review of related literature. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-36) dates disclosure of the digests. Several reviews were ongoing. This record makes no claim of correctness or priority.
 
+### Checkpoint 37 · Manuscript revisions and research reviews
+
+The [thirty-seventh commitment](checkpoints/checkpoint-37.sha256) records 41 SHA-256 digests for private archives covering research notes, independent reviews and the portfolio index. They include manuscript revisions, proof drafts, verification records and a new review of related literature. The [GitHub release](https://github.com/LucBefpon/elliptic-logarithms-lean/releases/tag/checkpoint-37) dates disclosure of the digests. Several reviews were ongoing. This record makes no claim of correctness or priority.
+
 ### Related preprints
 
 [Counting lattice points in a single centered planar ellipse](https://github.com/LucBefpon/lattice-counting/releases/tag/ellipses-v2.1) includes an elementary proof, selected Lean results and reproducible checks. The revised paper explains the connection to Ganz’s earlier boundary count.
